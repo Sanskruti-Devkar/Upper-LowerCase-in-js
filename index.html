@@ -1,0 +1,97 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>
+			string methods upper and lower case
+		</title>
+		<style>
+				body{
+					margin: 0;
+					padding: 0;
+					background: #e9ddff;
+				}
+
+				.box{
+					width: 40vw;
+					margin: 100px auto;
+					background: white;
+					padding: 30px;
+					border-radius: 15px;
+					text-align: center;
+				}
+
+				#write{
+					width: 80%;
+					padding: 12px;
+					font-size: 18px;
+					border: 2px solid #7b2cbf;
+					border-radius: 8px;
+					outline: none;
+				}
+
+				button{
+					margin-top: 20px;
+					width: 150px;
+					padding: 12px;
+					font-size: 18px;
+					background: #7b2cbf;
+					color: white;
+					border: none;
+					border-radius: 8px;
+					
+				}
+
+
+				#change{
+					margin-top: 25px;
+					font-size: 23px;
+					color: #5a189a;
+					font-weight: bold;
+				}
+		</style>
+	</head>
+	<body>
+	
+		
+		
+
+			<div class="box">
+				<input type="text" id="write" placeholder="Enter text">
+				<br><br>
+
+				<button onclick="upperCase()">Switch Case</button>
+
+				<h3 id="change"></h3>
+			</div>
+
+				<script>
+					var output = "";
+					var i = 0;
+
+				function upperCase(){
+
+					var a = document.getElementById("write").value;
+
+						if(i >= 0 && i <= a.length){
+
+							if(a[i] == a[i].toUpperCase()){
+								output = output + a[i].toLowerCase();
+								i++;
+								document.getElementById('change').textContent = output;
+							}
+							else{
+								output = output + a[i].toUpperCase();
+								i++;
+								document.getElementById('change').textContent = output;
+							}
+
+						}
+						upperCase();
+					
+
+				}
+
+				</script>
+
+</body>
+</html>
