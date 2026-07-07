@@ -25,7 +25,7 @@ A simple JavaScript project that converts the case of each character entered by 
 ##  How It Works
 
 1. Enter text in the input field.
-2. Click the *Switch* button.
+2. Click the *Switch Case* button.
 3. The program changes uppercase letters to lowercase and lowercase letters to uppercase.
 4. The converted text is displayed on the screen.
 
